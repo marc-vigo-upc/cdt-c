@@ -1,6 +1,6 @@
 # Constrained Delaunay Triangulation (CDT) in C
 
-A lightweight, self-contained C implementation for computing 2D Constrained Delaunay Triangulations (edge-constrained), originally developed at the Computer Graphics Section (*Secció d'Informàtica Gràfica*), Department of Computer Science (LSI), Universitat Politècnica de Catalunya (UPC).
+A lightweight, self-contained C implementation for computing 2D Constrained Delaunay Triangulations (edge-constrained), originally developed at the Universitat Politècnica de Catalunya (UPC).
 
 ## Overview
 
