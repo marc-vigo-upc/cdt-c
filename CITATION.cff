@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite both the software and the associated journal article."
+title: "Constrained Delaunay Triangulation (CDT) in C"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+keywords:
+  - "Constrained Delaunay Triangulation"
+  - "Computational Geometry"
+  - "Mesh Generation"
+  - "C"
+authors:
+  - family-names: "Vigo-Anglada"
+    given-names: "Marc"
+    orcid: "https://orcid.org/0000-0001-7412-0425"
+    affiliation: "Universitat Politècnica de Catalunya (UPC)"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Vigo-Anglada"
+      given-names: "Marc"
+  title: "An improved incremental algorithm for constructing restricted Delaunay triangulations"
+  journal: "Computers & Graphics"
+  volume: 21
+  issue: 2
+  start: 215
+  end: 223
+  year: 1997
+  month: 3
+  doi: "10.1016/S0097-8493(96)00085-4"
